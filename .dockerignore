@@ -1,0 +1,36 @@
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local SQLite databases
+dev.db
+*.db
+*.sqlite
+*.sqlite3
+instance/
+
+# Git metadata
+.git/
+.gitignore
+
+# Python caches
+**/__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Project backups and repair scripts
+*.bak
+routes_*backup.py
+routes_before_*.py
+repair_routes.py
+migrations/versions/*_backup.txt
+
+# Temporary authentication files
+*_login.json
+test_event.json
